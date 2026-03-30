@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Color palette */
+  --accent: #6366f1;
+  --accent-muted: rgba(99, 102, 241, 0.1);
+  --accent-hover: #4f46e5;
+
+  /* Light theme */
+  --bg: #f8f8fc;
+  --sidebar-bg: #ffffff;
+  --card-bg: #ffffff;
+  --input-bg: #ffffff;
+  --border: #e5e7eb;
+  --hover-bg: #f3f4f6;
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+
+  font-family: 'Sora', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f0f13;
+    --sidebar-bg: #16161d;
+    --card-bg: #1c1c26;
+    --input-bg: #1c1c26;
+    --border: #2a2a38;
+    --hover-bg: #22222e;
+    --text-primary: #f1f1f5;
+    --text-secondary: #8b8ba8;
+  }
+
+  .errorBox {
+    background: #2a1515 !important;
+    border-color: #7f1d1d !important;
+  }
+}
+
+html, body {
+  height: 100%;
+  color: var(--text-primary);
+  background: var(--bg);
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-secondary); }

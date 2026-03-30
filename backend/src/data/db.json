@@ -1,0 +1,82 @@
+{
+  "members": [
+    {
+      "id": "1a2b3c4d-0001",
+      "name": "Sarah Chen",
+      "role": "Lead Engineer",
+      "department": "Engineering",
+      "email": "sarah.chen@squarestech.com",
+      "avatar": "SC",
+      "status": "active",
+      "joinedAt": "2022-03-15T00:00:00.000Z",
+      "tasks": [
+        {
+          "id": "t001",
+          "title": "Refactor auth module",
+          "status": "in-progress",
+          "priority": "high"
+        },
+        {
+          "id": "t002",
+          "title": "Write unit tests",
+          "status": "todo",
+          "priority": "medium"
+        }
+      ]
+    },
+    {
+      "id": "1a2b3c4d-0002",
+      "name": "Marcus Webb",
+      "role": "Product Designer",
+      "department": "Design",
+      "email": "marcus.webb@squarestech.com",
+      "avatar": "MW",
+      "status": "active",
+      "joinedAt": "2021-11-01T00:00:00.000Z",
+      "tasks": [
+        {
+          "id": "t003",
+          "title": "Redesign onboarding flow",
+          "status": "done",
+          "priority": "high"
+        },
+        {
+          "id": "t004",
+          "title": "Create icon set",
+          "status": "in-progress",
+          "priority": "low"
+        }
+      ]
+    },
+    {
+      "id": "1a2b3c4d-0004",
+      "name": "James Okoye",
+      "role": "DevOps Engineer",
+      "department": "Infrastructure",
+      "email": "james.okoye@squarestech.com",
+      "avatar": "JO",
+      "status": "active",
+      "joinedAt": "2022-07-22T00:00:00.000Z",
+      "tasks": [
+        {
+          "id": "t006",
+          "title": "Kubernetes cluster upgrade",
+          "status": "in-progress",
+          "priority": "high"
+        },
+        {
+          "id": "t007",
+          "title": "Cost optimization audit",
+          "status": "todo",
+          "priority": "medium"
+        },
+        {
+          "id": "t008",
+          "title": "Document deployment process",
+          "status": "done",
+          "priority": "low"
+        }
+      ]
+    }
+  ]
+}
